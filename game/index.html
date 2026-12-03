@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Velocity GP — Sunset Circuit</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1020; height: 100%; overflow: hidden; }
+  #wrap { display: flex; align-items: center; justify-content: center; height: 100%; }
+  canvas { max-width: 100vw; max-height: 100vh; display: block; background: #3f7a34; }
+  #touch { position: fixed; left: 0; right: 0; bottom: 0; display: none;
+    justify-content: space-between; padding: 0 14px 14px; pointer-events: none; z-index: 5; }
+  #touch .pad { display: flex; gap: 10px; pointer-events: auto; }
+  #touch button { width: 64px; height: 64px; border-radius: 50%; border: 2px solid rgba(255,255,255,.7);
+    background: rgba(0,0,0,.45); color: #fff; font-size: 26px; touch-action: none; }
+  #touch button:active { background: rgba(255,212,59,.6); }
+  @media (pointer: coarse) { #touch { display: flex; } }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<div id="touch">
+  <div class="pad">
+    <button data-k="left" aria-label="Steer left">&#9664;</button>
+    <button data-k="right" aria-label="Steer right">&#9654;</button>
+  </div>
+  <div class="pad">
+    <button data-k="down" aria-label="Brake">&#9660;</button>
+    <button data-k="up" aria-label="Accelerate">&#9650;</button>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
