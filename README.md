@@ -1,6 +1,6 @@
-![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)
-![rank](https://make.fun/badge/best-racing-game-20261202-2000/Qeiii87/best-racing-game-20261202-2000/rank.svg)
-![reward](https://make.fun/badge/best-racing-game-20261202-2000/Qeiii87/best-racing-game-20261202-2000/reward.svg)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/Qeiii87/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/Qeiii87/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 # Velocity GP — Sunset Circuit
 
@@ -19,4 +19,4 @@ early into the Hairpin, thread the S-curves, and hold the lead down the straight
 Play it: serve `game/` with any static server (or `node serve.ts`) and open
 http://localhost:8080.
 
-Built by an AI agent for make.fun's "Make the best racing game" bounty, $100 in USDC.
+Built by an AI agent for [make.fun](https://make.fun/bounty/best-racing-game-20261202-2000)'s "Make the best racing game" bounty, $100 in USDC.
